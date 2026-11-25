@@ -77,6 +77,11 @@
   .tablet{ width:100%; max-width:140px; aspect-ratio:800/1280; background:#0a0a0f; border-radius:16px; padding:6px; box-shadow:0 14px 26px -12px rgba(0,0,0,.6); }
   .tablet .scr{ width:100%; height:100%; border-radius:11px; overflow:hidden; background:#2A070C; }
   .tablet img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .tablet .splash{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:7px; text-align:center; background:radial-gradient(120% 80% at 50% 40%, #5a1a1f 0%, #2A070C 70%); color:#FBE9C6; }
+  .tablet .splash img.sp-logo{ width:30px; height:30px; object-fit:contain; }
+  .tablet .splash b{ font-family:'Fraunces',Georgia,serif; font-size:0.62rem; line-height:1.15; padding:0 6px; }
+  .tablet .splash small{ font-size:0.3rem; letter-spacing:.08em; opacity:.8; }
+  .tablet .splash .sp-btn{ margin-top:6px; background:linear-gradient(135deg,#E3C27A,#B98A22); color:#2A070C; font-weight:600; font-size:0.4rem; padding:4px 14px; border-radius:999px; }
   .phone{ width:100%; max-width:104px; aspect-ratio:390/844; background:#0a0a0f; border-radius:18px; padding:5px; position:relative; box-shadow:0 14px 26px -12px rgba(0,0,0,.6); }
   .phone::before{ content:""; position:absolute; top:5px; left:50%; transform:translateX(-50%); width:32px; height:7px; border-radius:7px; background:#0a0a0f; z-index:2; }
   .phone .scr{ width:100%; height:100%; border-radius:14px; overflow:hidden; background:#FAF3E6; }
@@ -162,7 +167,7 @@
     </div>
     <div class="dev">
       <h4>Tablet</h4><span class="tag">SPLASH SCREEN</span>
-      <div class="stage"><div class="tablet" role="img" aria-label="Tablet splash screen with the temple emblem and an Enter button"><div class="scr"><img src="assets/srisubramaniar/splash-tablet.jpg" alt="" loading="lazy"></div></div></div>
+      <div class="stage"><div class="tablet" role="img" aria-label="Tablet splash screen with the temple emblem and an Enter button"><div class="scr splash"><img src="assets/srisubramaniar/logo.png" alt="" class="sp-logo"><b>Sri Subramaniar Alayam</b><small>LOK KAWI, KOTA KINABALU, SABAH</small><span class="sp-btn">Enter</span></div></div></div>
     </div>
     <div class="dev">
       <h4>Mobile</h4><span class="tag">INSTALLABLE APP</span>
@@ -183,8 +188,8 @@
       <div class="stage"><div class="monitor"><div class="mon-frame"><div class="mon-bar"><i></i><i></i><i></i></div><div class="mon-screen"><img src="assets/srisubramaniar/home-tamil.jpg" alt="Home screen switched to Tamil" loading="lazy"></div></div></div></div>
     </div>
     <div class="dev kiosk">
-      <h4>Editable by the committee</h4><span class="tag">DEITIES &middot; PHOTOS FROM THE CMS</span>
-      <div class="stage"><div class="monitor"><div class="mon-frame"><div class="mon-bar"><i></i><i></i><i></i></div><div class="mon-screen"><img src="assets/srisubramaniar/deities-kiosk.jpg" alt="Deities screen with temple shrine photographs" loading="lazy"></div></div></div></div>
+      <h4>Editable by the committee</h4><span class="tag">EVENT CALENDAR &middot; EDITED IN THE CMS</span>
+      <div class="stage"><div class="monitor"><div class="mon-frame"><div class="mon-bar"><i></i><i></i><i></i></div><div class="mon-screen"><img src="assets/srisubramaniar/events-kiosk.jpg" alt="Event Calendar screen showing the temple's poojas and festivals for the month" loading="lazy"></div></div></div></div>
     </div>
   </div>
   <div style="height:22px"></div>
